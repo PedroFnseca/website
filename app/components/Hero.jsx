@@ -8,7 +8,7 @@ export default function Hero() {
   const { dictionary, t } = useLanguage();
 
   return (
-    <div className="relative isolate overflow-hidden bg-background">
+    <div id="about" className="relative isolate overflow-hidden bg-background">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 py-12 sm:py-20 lg:flex lg:items-center lg:gap-x-10 lg:px-8">
         <div className="mx-auto max-w-2xl lg:mx-0 lg:max-w-lg lg:flex-shrink-0">
           <motion.h1
@@ -27,6 +27,14 @@ export default function Hero() {
           >
             {t("hero.subtitle")}
           </motion.p>
+          <motion.p
+            className="mt-4 text-sm sm:text-base leading-7 text-foreground font-medium"
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.8, delay: 0.3 }}
+          >
+            {t("hero.offer")}
+          </motion.p>
           <motion.div
             className="mt-6 sm:mt-10 flex flex-col sm:flex-row items-stretch sm:items-center gap-4 sm:gap-x-6"
             initial={{ opacity: 0, y: 20 }}
@@ -35,6 +43,12 @@ export default function Hero() {
           >
             <a href="#contact" className="apple-button text-center">
               {dictionary.general.viewProjects}
+            </a>
+            <a
+              href="#services"
+              className="rounded-full border border-border px-6 py-3 font-semibold text-foreground text-center transition-colors hover:border-foreground"
+            >
+              {t("hero.secondaryCta")}
             </a>
           </motion.div>
         </div>

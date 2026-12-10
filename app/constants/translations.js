@@ -25,8 +25,29 @@ export const languageOptions = [
 export const translations = {
   "pt-BR": {
     metadata: {
-      title: "Pedro Fonseca | Full Stack Developer",
-      description: "Portfólio de Pedro Fonseca - Desenvolvedor Full Stack",
+      title: "Pedro Fonseca | Desenvolvimento de Sites, Sistemas, APIs e Automações",
+      description:
+        "Contrate desenvolvimento full stack: sites, sistemas, APIs e backend, automações e IoT com ESP32. Projetos sob medida para empresas e startups, do baixo nível à nuvem.",
+      keywords: [
+        "desenvolvedor full stack",
+        "criação de sites",
+        "desenvolvimento de sistemas",
+        "APIs",
+        "backend",
+        "automações",
+        "IoT",
+        "ESP32",
+        "freelancer",
+      ],
+      openGraph: {
+        title: "Pedro Fonseca | Desenvolvimento de Sites, Sistemas, APIs e Automações",
+        description:
+          "Contrate desenvolvimento full stack: sites, sistemas, APIs e backend, automações e IoT com ESP32. Projetos sob medida para empresas e startups.",
+        type: "website",
+        locale: "pt_BR",
+        url: "https://pedrofnseca.dev",
+        siteName: "Pedro Fonseca",
+      },
     },
     general: {
       name: "Pedro Fonseca",
@@ -42,12 +63,16 @@ export const translations = {
         projects: "Projetos",
         journey: "Jornada",
         about: "Sobre",
+        services: "Serviços",
         contact: "Contato",
       },
     },
     hero: {
       subtitle:
-        "Desenvolvedor Full Stack apaixonado por tecnologia, ciência e inovação. Criando soluções elegantes e eficientes do baixo nível à nuvem.",
+        "Desenvolvedor Full Stack para empresas e startups: sites, sistemas, APIs, automações e IoT com ESP32 — do baixo nível à nuvem.",
+      offer:
+        "Tem um projeto para tirar do papel? Me conte o que você precisa por e-mail e receba uma proposta.",
+      secondaryCta: "Ver serviços",
     },
     wearYourStory: {
       description:
@@ -301,6 +326,7 @@ export const translations = {
         about: "Sobre",
         projects: "Projetos",
         journey: "Jornada",
+        services: "Serviços",
       },
       credit: "Desenvolvido por Pedro Fonseca",
     },
@@ -315,36 +341,54 @@ export const translations = {
       eyebrow: "Contato",
       title: "Vamos conversar",
       subtitle: "Estou disponível para novas oportunidades, projetos e colaborações.",
+      form: {
+        title: "Conte sobre o seu projeto",
+        nameLabel: "Seu nome",
+        namePlaceholder: "Como posso te chamar?",
+        emailLabel: "Seu e-mail",
+        emailPlaceholder: "voce@empresa.com",
+        projectTypeLabel: "Tipo de projeto",
+        otherOption: "Outro",
+        messageLabel: "O que você precisa?",
+        messagePlaceholder:
+          "Descreva o projeto: o que precisa ser criado, para quem e em qual prazo.",
+        submit: "Enviar por e-mail",
+        note: "O formulário abre o seu aplicativo de e-mail com tudo preenchido. Nenhum dado é enviado ou armazenado por este site.",
+        subjectPrefix: "Novo projeto",
+      },
     },
     services: {
-      title: "Nossos Serviços",
+      title: "Serviços",
+      subtitle:
+        "O que eu faço por você: projetos sob medida, do primeiro rascunho à entrega.",
+      cta: "Solicitar orçamento por e-mail",
       items: [
         {
-          title: "UI/UX Design",
+          title: "Sites e sistemas full stack",
           description:
-            "Criação de interfaces intuitivas e impactantes que encantam usuários.",
-          icon: "Paintbrush",
+            "Sites e sistemas completos para o seu negócio: do desenho à entrega, com painel, login e integrações — prontos para crescer com você.",
+          icon: "Globe",
           colorClass: "text-blue-500",
         },
         {
-          title: "Desenvolvimento Web",
+          title: "APIs e backend",
           description:
-            "Construção de aplicações robustas, escaláveis e de alta performance.",
-          icon: "Code",
+            "APIs rápidas e confiáveis para conectar seus sistemas, apps e dispositivos, com dados organizados e seguros.",
+          icon: "Server",
           colorClass: "text-green-500",
         },
         {
-          title: "Marketing Digital",
+          title: "Automações",
           description:
-            "Estratégias que amplificam visibilidade, gerando conexões reais com o público.",
-          icon: "Megaphone",
+            "Automações que eliminam tarefas repetitivas: planilhas, relatórios e processos que passam a rodar sozinhos.",
+          icon: "Workflow",
           colorClass: "text-yellow-500",
         },
         {
-          title: "Desenvolvimento Mobile",
+          title: "IoT / ESP32",
           description:
-            "Criação de experiências inovadoras para dispositivos iOS e Android.",
-          icon: "Smartphone",
+            "Dispositivos conectados com ESP32: sensores e hardware que enviam dados para a nuvem e viram informação útil.",
+          icon: "Cpu",
           colorClass: "text-purple-500",
         },
       ],
@@ -357,8 +401,28 @@ export const translations = {
 
   "en-US": {
     metadata: {
-      title: "Pedro Fonseca | Full Stack Developer",
-      description: "Portfolio of Pedro Fonseca - Full Stack Developer",
+      title: "Pedro Fonseca | Full Stack Development — Websites, APIs & Automation",
+      description:
+        "Hire full stack development: websites, systems, APIs and backend, automation and IoT with ESP32. Custom projects for companies and startups, from low level to the cloud.",
+      keywords: [
+        "full stack developer",
+        "website development",
+        "systems development",
+        "APIs",
+        "backend",
+        "automation",
+        "IoT",
+        "ESP32",
+        "freelancer",
+      ],
+      openGraph: {
+        title: "Pedro Fonseca | Full Stack Development — Websites, APIs & Automation",
+        description:
+          "Hire full stack development: websites, systems, APIs and backend, automation and IoT with ESP32. Custom projects for companies and startups.",
+        type: "website",
+        locale: "en_US",
+        siteName: "Pedro Fonseca",
+      },
     },
     general: {
       name: "Pedro Fonseca",
@@ -376,12 +440,16 @@ export const translations = {
         projects: "Projects",
         journey: "Journey",
         about: "About",
+        services: "Services",
         contact: "Contact",
       },
     },
     hero: {
       subtitle:
-        "Full Stack Developer passionate about technology, science, and innovation. Creating elegant and efficient solutions from low level to the cloud.",
+        "Full Stack Developer for companies and startups: websites, systems, APIs, automation and IoT with ESP32 — from low level to the cloud.",
+      offer:
+        "Have a project to get off the ground? Tell me what you need by email and get a proposal.",
+      secondaryCta: "See services",
     },
     wearYourStory: {
       description:
@@ -633,6 +701,7 @@ export const translations = {
         about: "About",
         projects: "Projects",
         journey: "Journey",
+        services: "Services",
         contact: "Contact",
       },
       credit: "Developed by Pedro Fonseca",
@@ -648,36 +717,54 @@ export const translations = {
       eyebrow: "Contact",
       title: "Let's talk",
       subtitle: "I'm available for new opportunities, projects and collaborations.",
+      form: {
+        title: "Tell me about your project",
+        nameLabel: "Your name",
+        namePlaceholder: "What should I call you?",
+        emailLabel: "Your email",
+        emailPlaceholder: "you@company.com",
+        projectTypeLabel: "Project type",
+        otherOption: "Other",
+        messageLabel: "What do you need?",
+        messagePlaceholder:
+          "Describe the project: what needs to be built, for whom, and by when.",
+        submit: "Send by email",
+        note: "The form opens your email app with everything filled in. No data is sent or stored by this site.",
+        subjectPrefix: "New project",
+      },
     },
     services: {
-      title: "Our Services",
+      title: "Services",
+      subtitle:
+        "What I do for you: custom projects, from the first sketch to delivery.",
+      cta: "Request a quote by email",
       items: [
         {
-          title: "UI/UX Design",
+          title: "Full stack websites and systems",
           description:
-            "Creation of intuitive and impactful interfaces that delight users.",
-          icon: "Paintbrush",
+            "Complete websites and systems for your business: from design to delivery, with dashboards, login and integrations — ready to grow with you.",
+          icon: "Globe",
           colorClass: "text-blue-500",
         },
         {
-          title: "Web Development",
+          title: "APIs and backend",
           description:
-            "Building robust, scalable, high-performance applications.",
-          icon: "Code",
+            "Fast, reliable APIs to connect your systems, apps and devices, with organized, secure data.",
+          icon: "Server",
           colorClass: "text-green-500",
         },
         {
-          title: "Digital Marketing",
+          title: "Automation",
           description:
-            "Strategies that expand visibility and create real audience connection.",
-          icon: "Megaphone",
+            "Automation that removes repetitive work: spreadsheets, reports and processes that start running on their own.",
+          icon: "Workflow",
           colorClass: "text-yellow-500",
         },
         {
-          title: "Mobile Development",
+          title: "IoT / ESP32",
           description:
-            "Creating innovative experiences for iOS and Android devices.",
-          icon: "Smartphone",
+            "Connected devices with ESP32: sensors and hardware that send data to the cloud and turn it into useful information.",
+          icon: "Cpu",
           colorClass: "text-purple-500",
         },
       ],
@@ -690,8 +777,28 @@ export const translations = {
 
   "es-ES": {
     metadata: {
-      title: "Pedro Fonseca | Desarrollador Full Stack",
-      description: "Portafolio de Pedro Fonseca - Desarrollador Full Stack",
+      title: "Pedro Fonseca | Desarrollo Full Stack — Sitios, APIs y Automatización",
+      description:
+        "Contrata desarrollo full stack: sitios, sistemas, APIs y backend, automatizaciones e IoT con ESP32. Proyectos a medida para empresas y startups, del bajo nivel a la nube.",
+      keywords: [
+        "desarrollador full stack",
+        "creación de sitios",
+        "desarrollo de sistemas",
+        "APIs",
+        "backend",
+        "automatización",
+        "IoT",
+        "ESP32",
+        "freelancer",
+      ],
+      openGraph: {
+        title: "Pedro Fonseca | Desarrollo Full Stack — Sitios, APIs y Automatización",
+        description:
+          "Contrata desarrollo full stack: sitios, sistemas, APIs y backend, automatizaciones e IoT con ESP32. Proyectos a medida para empresas y startups.",
+        type: "website",
+        locale: "es_ES",
+        siteName: "Pedro Fonseca",
+      },
     },
     general: {
       name: "Pedro Fonseca",
@@ -709,12 +816,16 @@ export const translations = {
         projects: "Proyectos",
         journey: "Trayectoria",
         about: "Acerca de",
+        services: "Servicios",
         contact: "Contacto",
       },
     },
     hero: {
       subtitle:
-        "Desarrollador Full Stack apasionado por la tecnología, la ciencia y la innovación. Creando soluciones elegantes y eficientes desde el bajo nivel hasta la nube.",
+        "Desarrollador Full Stack para empresas y startups: sitios, sistemas, APIs, automatizaciones e IoT con ESP32 — del bajo nivel a la nube.",
+      offer:
+        "¿Tienes un proyecto para sacar adelante? Cuéntame qué necesitas por correo y recibe una propuesta.",
+      secondaryCta: "Ver servicios",
     },
     wearYourStory: {
       description:
@@ -966,6 +1077,7 @@ export const translations = {
         about: "Sobre mí",
         projects: "Proyectos",
         journey: "Trayectoria",
+        services: "Servicios",
         contact: "Contacto",
       },
       credit: "Desarrollado por Pedro Fonseca",
@@ -981,36 +1093,54 @@ export const translations = {
       eyebrow: "Contacto",
       title: "Hablemos",
       subtitle: "Estoy disponible para nuevas oportunidades, proyectos y colaboraciones.",
+      form: {
+        title: "Cuéntame sobre tu proyecto",
+        nameLabel: "Tu nombre",
+        namePlaceholder: "¿Cómo te llamo?",
+        emailLabel: "Tu correo",
+        emailPlaceholder: "tu@empresa.com",
+        projectTypeLabel: "Tipo de proyecto",
+        otherOption: "Otro",
+        messageLabel: "¿Qué necesitas?",
+        messagePlaceholder:
+          "Describe el proyecto: qué hay que crear, para quién y en qué plazo.",
+        submit: "Enviar por correo",
+        note: "El formulario abre tu aplicación de correo con todo completado. Este sitio no envía ni guarda ningún dato.",
+        subjectPrefix: "Nuevo proyecto",
+      },
     },
     services: {
-      title: "Nuestros Servicios",
+      title: "Servicios",
+      subtitle:
+        "Lo que hago por ti: proyectos a medida, del primer boceto a la entrega.",
+      cta: "Solicitar presupuesto por correo",
       items: [
         {
-          title: "Diseño UI/UX",
+          title: "Sitios y sistemas full stack",
           description:
-            "Creación de interfaces intuitivas e impactantes que encantan a los usuarios.",
-          icon: "Paintbrush",
+            "Sitios y sistemas completos para tu negocio: del diseño a la entrega, con panel, inicio de sesión e integraciones — listos para crecer contigo.",
+          icon: "Globe",
           colorClass: "text-blue-500",
         },
         {
-          title: "Desarrollo Web",
+          title: "APIs y backend",
           description:
-            "Construcción de aplicaciones robustas, escalables y de alto rendimiento.",
-          icon: "Code",
+            "APIs rápidas y confiables para conectar tus sistemas, apps y dispositivos, con datos organizados y seguros.",
+          icon: "Server",
           colorClass: "text-green-500",
         },
         {
-          title: "Marketing Digital",
+          title: "Automatizaciones",
           description:
-            "Estrategias que amplifican visibilidad y generan conexión real con el público.",
-          icon: "Megaphone",
+            "Automatizaciones que eliminan tareas repetitivas: planillas, informes y procesos que empiezan a funcionar solos.",
+          icon: "Workflow",
           colorClass: "text-yellow-500",
         },
         {
-          title: "Desarrollo Móvil",
+          title: "IoT / ESP32",
           description:
-            "Creación de experiencias innovadoras para dispositivos iOS y Android.",
-          icon: "Smartphone",
+            "Dispositivos conectados con ESP32: sensores y hardware que envían datos a la nube y los convierten en información útil.",
+          icon: "Cpu",
           colorClass: "text-purple-500",
         },
       ],

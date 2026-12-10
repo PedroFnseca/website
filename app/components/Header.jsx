@@ -23,6 +23,7 @@ export default function Header() {
 
   const navigation = [
     { href: "#about", label: t("header.nav.about") },
+    { href: "#services", label: t("header.nav.services") },
     { href: "#projects", label: t("header.nav.projects") },
     { href: "#timeline", label: t("header.nav.journey") },
     { href: "#contact", label: t("header.nav.contact") },

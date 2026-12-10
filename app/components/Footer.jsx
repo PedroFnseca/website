@@ -7,6 +7,7 @@ export default function Footer() {
   const { dictionary } = useLanguage();
   const footerNav = [
     { label: dictionary.footer.nav.about, href: "#about" },
+    { label: dictionary.footer.nav.services, href: "#services" },
     { label: dictionary.footer.nav.projects, href: "#projects" },
     { label: dictionary.footer.nav.journey, href: "#timeline" },
     { label: dictionary.contact.eyebrow, href: "#contact" },
@@ -51,7 +52,7 @@ export default function Footer() {
           </Link>
         </div>
         <p className="mt-8 text-center text-sm leading-5 text-muted-foreground">
-          {dictionary.footer.credit} ® {new Date().getFullYear()}
+          © {new Date().getFullYear()} {dictionary.footer.credit}
         </p>
       </div>
     </footer>
