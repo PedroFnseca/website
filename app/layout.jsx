@@ -21,6 +21,33 @@ export default function RootLayout({ children }) {
         <link rel="preconnect" href="https://api.github.com" />
         <link rel="dns-prefetch" href="https://www.googletagmanager.com" />
         <link rel="dns-prefetch" href="https://www.google-analytics.com" />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": ["Person", "ProfessionalService"],
+              name: "Pedro Fonseca",
+              url: "https://pedrofnseca.dev",
+              jobTitle: "Full Stack Developer",
+              description:
+                "Desenvolvimento full stack para empresas e startups: sites, sistemas, APIs e backend, automações e IoT com ESP32.",
+              knowsAbout: [
+                "Desenvolvimento full stack",
+                "APIs",
+                "Backend",
+                "Automações",
+                "IoT",
+                "ESP32",
+              ],
+              areaServed: "BR",
+              sameAs: [
+                "https://github.com/PedroFnseca",
+                "https://www.linkedin.com/in/pedrofnseca",
+              ],
+            }),
+          }}
+        />
       </head>
       <body
         className={`${inter.className} min-h-screen bg-background text-foreground`}
